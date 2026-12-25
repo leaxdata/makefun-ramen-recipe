@@ -6,7 +6,8 @@ OUTPUT_PATH = Path("/output/entry.txt")
 EXPECTED_LENGTH = 197
 
 # Order follows the cooking: broth first, noodles timed, toppings on,
-# and the chili-oil trick last so the judge remembers it.
+# and the chili-oil trick last so the judge remembers it. Tahini gives
+# the miso broth body without a long tonkotsu simmer.
 recipe = " ".join(
     [
         "Simmer chicken backs, ginger, garlic 40 minutes;",
